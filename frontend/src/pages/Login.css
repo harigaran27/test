@@ -1,0 +1,19 @@
+.form-button{
+    padding: 12px;
+    font-size: 16px;
+    background-color: #AECBFA;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    border: none;
+}
+
+.login-container{
+    text-align: center;
+    align-items: center;
+    margin-top: 8%;
+}
+.form-container{
+    padding: 40px;
+    border-radius: 8px;
+}
