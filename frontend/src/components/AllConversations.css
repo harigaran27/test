@@ -1,0 +1,13 @@
+.start-chat-wrapper{
+    cursor: pointer;
+    color: #2e68c5;
+}
+.font-family-css span{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fire Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+

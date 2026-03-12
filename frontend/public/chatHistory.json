@@ -1,0 +1,45 @@
+{
+    "chatHistory": [
+        {
+ 
+            "role": "assistant",
+            "title": "Yesterday",
+            "data": [{
+                "content": "share price details"
+            },
+           
+            {
+                "content": "provide content"
+            }]
+   
+        },
+        {
+ 
+            "role": "assistant",
+            "title": "Previous 7 Days",
+            "data": [{
+                "content": "how to convert..."
+            },
+           
+            {
+                "content": "how to show data..."
+            }]
+   
+        },
+        {
+ 
+            "role": "assistant",
+            "title": "October",
+            "data": [{
+                "content": "how to convert..."
+            },
+           
+            {
+                "content": "how to show data..."
+            }]
+   
+        }
+    ]
+   
+}
+ 

@@ -1,0 +1,54 @@
+
+  :root{
+    --header-height: 64px;
+    --bottom-height: 75px;
+    --prompt-height: 65px;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+   
+  /* Main parent container */
+  .main {
+    width: 100%;
+    min-height: 100vh; /* Full viewport height */
+    display: flex;
+    flex-direction: column; /* Stack header and content vertically */
+  }
+   
+  /* Content container */
+  .content {
+    width: 100%;
+    flex: 1; /* Take remaining space */
+    display: flex;
+    height: calc(100vh - var(--header-height) - var(--bottom-height)); /* Sidebar and message-content side by side */
+  }
+   
+  /* Sidebar */
+  .sidebar {
+    width: 20%; /* Adjust as needed */
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-right: 1px solid #ccc;
+  }
+   
+  /* Message content */
+  .message-content {
+    flex: 1; /* Take remaining width */
+    background-color: #fff;
+    padding: 15px;
+  }
+   
+  /* Responsive: stack sidebar and content on small screens */
+  @media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+    }
+  }

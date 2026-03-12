@@ -1,0 +1,15 @@
+#list of dependencies
+fastapi
+uvicorn
+google-cloud-bigquery
+langgraph
+openai  # or azure-openai
+tenacity
+python-dotenv
+langgraph-checkpoint-sqlite
+aiosqlite
+pandas
+numpy
+db-dtypes
+reportlab
+langgraph-checkpoint-cosmosdb
